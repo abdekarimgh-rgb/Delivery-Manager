@@ -60,8 +60,9 @@ where amount > (select avg(deliveries.amount)
                 from deliveries);
 
 --comparer le montant total des livraisons entre deux mois différents;
+
 SELECT MONTH(deliveries.delivery_date) AS MOINS,
        SUM(deliveries.amount) AS  MONTEMT
 FROM deliveries
-WHERE MONTH(delivery_date) IN ("10", "11")
+WHERE MONTH(delivery_date) IN ("09", "11")
 GROUP BY MONTH(delivery_date)
