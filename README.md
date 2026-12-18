@@ -1,6 +1,3 @@
-## diagram
-![ERD diagram](capture/ERD.png)
-
 # Delivery Manager
 
 ## Description du projet
